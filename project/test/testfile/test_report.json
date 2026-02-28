@@ -1,0 +1,213 @@
+[
+    {
+        "fileName": "test_minmax.csv",
+        "filePath": "test/testfile/test_minmax.csv",
+        "fileSize": 254,
+        "encoding": "UTF-8",
+        "success": true,
+        "processingTime": 0.018,
+        "statistics": {
+            "lineCount": 5,
+            "columnCount": 6,
+            "fieldStats": [
+                {
+                    "fieldName": "Name",
+                    "fieldIndex": 0,
+                    "type": "STRING",
+                    "totalCount": 5,
+                    "nullCount": 0,
+                    "nullPercentage": 0.00,
+                    "hasNumericStats": false,
+                    "hasDateTimeStats": false,
+                    "hasStringStats": true,
+                    "minLength": 3,
+                    "maxLength": 7,
+                    "avgLength": 4.60,
+                    "minStringValue": "Alice",
+                    "maxStringValue": "Eve"
+                },
+                {
+                    "fieldName": "Age",
+                    "fieldIndex": 1,
+                    "type": "INTEGER",
+                    "totalCount": 5,
+                    "nullCount": 0,
+                    "nullPercentage": 0.00,
+                    "hasNumericStats": true,
+                    "minValue": 25.00,
+                    "maxValue": 35.00,
+                    "avgValue": 30.00,
+                    "sumValue": 150.00,
+                    "hasDateTimeStats": false,
+                    "hasStringStats": false
+                },
+                {
+                    "fieldName": "Salary",
+                    "fieldIndex": 2,
+                    "type": "FLOAT",
+                    "totalCount": 5,
+                    "nullCount": 0,
+                    "nullPercentage": 0.00,
+                    "hasNumericStats": true,
+                    "minValue": 5000.50,
+                    "maxValue": 6000.00,
+                    "avgValue": 5500.25,
+                    "sumValue": 27501.25,
+                    "hasDateTimeStats": false,
+                    "hasStringStats": false
+                },
+                {
+                    "fieldName": "Department",
+                    "fieldIndex": 3,
+                    "type": "STRING",
+                    "totalCount": 5,
+                    "nullCount": 0,
+                    "nullPercentage": 0.00,
+                    "hasNumericStats": false,
+                    "hasDateTimeStats": false,
+                    "hasStringStats": true,
+                    "minLength": 2,
+                    "maxLength": 11,
+                    "avgLength": 7.60,
+                    "minStringValue": "Engineering",
+                    "maxStringValue": "Sales"
+                },
+                {
+                    "fieldName": "JoinDate",
+                    "fieldIndex": 4,
+                    "type": "DATETIME",
+                    "totalCount": 5,
+                    "nullCount": 0,
+                    "nullPercentage": 0.00,
+                    "hasNumericStats": false,
+                    "hasDateTimeStats": true,
+                    "minDateTime": "2021-11-10",
+                    "maxDateTime": "2023-03-25",
+                    "hasStringStats": false
+                },
+                {
+                    "fieldName": "Score",
+                    "fieldIndex": 5,
+                    "type": "FLOAT",
+                    "totalCount": 5,
+                    "nullCount": 0,
+                    "nullPercentage": 0.00,
+                    "hasNumericStats": true,
+                    "minValue": 85.50,
+                    "maxValue": 92.00,
+                    "avgValue": 88.70,
+                    "sumValue": 443.50,
+                    "hasDateTimeStats": false,
+                    "hasStringStats": false
+                }
+            ]
+        }
+    },
+    {
+        "fileName": "test_string_order.csv",
+        "filePath": "test/testfile/test_string_order.csv",
+        "fileSize": 239,
+        "encoding": "UTF-8",
+        "success": true,
+        "processingTime": 0.001,
+        "statistics": {
+            "lineCount": 6,
+            "columnCount": 3,
+            "fieldStats": [
+                {
+                    "fieldName": "Product",
+                    "fieldIndex": 0,
+                    "type": "STRING",
+                    "totalCount": 6,
+                    "nullCount": 0,
+                    "nullPercentage": 0.00,
+                    "hasNumericStats": false,
+                    "hasDateTimeStats": false,
+                    "hasStringStats": true,
+                    "minLength": 5,
+                    "maxLength": 8,
+                    "avgLength": 5.83,
+                    "minStringValue": "Apple",
+                    "maxStringValue": "Zucchini"
+                },
+                {
+                    "fieldName": "Price",
+                    "fieldIndex": 1,
+                    "type": "FLOAT",
+                    "totalCount": 6,
+                    "nullCount": 0,
+                    "nullPercentage": 0.00,
+                    "hasNumericStats": true,
+                    "minValue": 0.80,
+                    "maxValue": 3.50,
+                    "avgValue": 1.97,
+                    "sumValue": 11.80,
+                    "hasDateTimeStats": false,
+                    "hasStringStats": false
+                },
+                {
+                    "fieldName": "Description",
+                    "fieldIndex": 2,
+                    "type": "STRING",
+                    "totalCount": 6,
+                    "nullCount": 0,
+                    "nullPercentage": 0.00{
+                        "fileName": "test_numeric_edge.csv",
+                        "filePath": "test/testfile/test_numeric_edge.csv",
+                        "fileSize": 87,
+                        "encoding": "UTF-8",
+                        "success": true,
+                        "processingTime": 0.001,
+                        "statistics": {
+                            "lineCount": 5,
+                            "columnCount": 3,
+                            "fieldStats": [
+                                {
+                                    "fieldName": "ID",
+                                    "fieldIndex": 0,
+                                    "type": "INTEGER",
+                                    "totalCount": 5,
+                                    "nullCount": 0,
+                                    "nullPercentage": 0.00,
+                                    "hasNumericStats": true,
+                                    "minValue": 1.00,
+                                    "maxValue": 5.00,
+                                    "avgValue": 3.00,
+                                    "sumValue": 15.00,
+                                    "hasDateTimeStats": false,
+                                    "hasStringStats": false
+                                },
+                                {
+                                    "fieldName": "Value",
+                                    "fieldIndex": 1,
+                                    "type": "FLOAT",
+                                    "totalCount": 5,
+                                    "nullCount": 0,
+                                    "nullPercentage": 0.00,
+                                    "hasNumericStats": true,
+                                    "minValue": -100.00,
+                                    "maxValue": 9999.99,
+                                    "avgValue": 3980.00,
+                                    "sumValue": 19899.98,
+                                    "hasDateTimeStats": false,
+                                    "hasStringStats": false
+                                },
+                                {
+                                    "fieldName": "Count",
+                                    "fieldIndex": 2,
+                                    "type": "INTEGER",
+                                    "totalCount": 5,
+                                    "nullCount": 0,
+                                    "nullPercentage": 0.00,
+                                    "hasNumericStats": true,
+                                    "minValue": -999.00,
+                                    "maxValue": 1000.00,
+                                    "avgValue": 90.20,
+                                    "sumValue": 451.00,
+                                    "hasDateTimeStats": false,
+                                    "hasStringStats": false
+                                }
+                            ]
+                        }
+                    }
+                ]
